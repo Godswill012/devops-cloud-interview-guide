@@ -1,4 +1,4 @@
-# Git Strategies (MAIN) — ours and theirs
+# Git Strategies  — ours and theirs
 ## Question  
 What are `ours` and `theirs` strategies in Git merges? How and when are they used?
 
